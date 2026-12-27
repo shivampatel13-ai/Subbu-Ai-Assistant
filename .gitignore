@@ -1,0 +1,17 @@
+# Environments & caches
+.venv/
+.venv312/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.vscode/
+
+# Secrets & local config
+.env
+.env.*
+
+# Runtime / generated media & data
+Data/*.mp3
+Data/ChatLog.json
+Frontend/Files/
+*.log
